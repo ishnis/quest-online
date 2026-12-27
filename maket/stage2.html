@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Восстанови чертёж — Школа Online</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="quest-session.js"></script>
+    <script defer src="navigation.js"></script>
+    <script defer src="tasks.js"></script>
+</head>
+<body class="wide">
+<div class="page-layout">
+    <div id="navigation"></div>
+    <main class="main-content">
+        <header class="page-header">
+            <p class="page-kicker">Этап 2 · Схема школьной сети</p>
+            <h1>Восстанови чертёж</h1>
+            <p id="team"></p>
+        </header>
+        <div class="memo"><b>Записи инженера</b>
+        Между кабинетами нет прямых соединений. Распределите ноутбуки поровну. В каждом кабинете подключите их к своему коммутатору. Соедините все три коммутатора и сервер с центральным коммутатором в серверной.</div>
+        <p>Выберите устройство и нажмите на нужную комнату. Для прокладки кабеля выберите два устройства. Повторное соединение убирает кабель.</p>
+        <div class="tools" id="tools"></div>
+        <div class="rooms"><svg aria-hidden="true"></svg></div>
+        <button class="tool" id="undo">Отменить действие</button>
+        <p class="field-hint" id="saved" role="status"></p>
+    </main>
+</div>
+</body>
+</html>

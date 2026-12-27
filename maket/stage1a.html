@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Этап 1. Засекреченный склад — Квест «Школа Online»</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="navigation.js"></script>
+</head>
+<body>
+    <div class="page-layout">
+        <div id="navigation"></div>
+
+        <main class="main-content">
+            <header class="page-header">
+                <p class="page-kicker">Этап 1.1 · Поиск оборудования</p>
+                <h1>Засекреченный склад</h1>
+            </header>
+
+            <section class="panel puzzle-panel" aria-labelledby="puzzle-title">
+                <div class="puzzle-heading">
+                    <h2 id="puzzle-title">Филворд</h2>
+                    <p class="time-limit">Осталось <span class="quest-clock" id="puzzle-clock">10:00</span></p>
+                </div>
+                <p class="task-team" id="puzzle-team" hidden>Команда <strong></strong></p>
+
+                <p class="instructions">Нажимайте на буквы по порядку, чтобы найти 8 названий компьютерного оборудования. Слова идут вправо, вниз и по диагонали вниз в обе стороны.</p>
+
+                <div class="grid-container" id="grid"></div>
+
+                <div class="puzzle-footer">
+                    <p class="counter">Найдено слов: <strong id="found-count">0</strong> / 8</p>
+                    <button type="button" class="btn btn-primary" id="btn-next" disabled>Далее <span aria-hidden="true">→</span></button>
+                </div>
+                <p class="message" id="puzzle-status" role="status"></p>
+            </section>
+        </main>
+    </div>
+
+    <script src="quest-session.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Сетевой лабиринт — Школа Online</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="quest-session.js"></script>
+    <script defer src="navigation.js"></script>
+    <script defer src="tasks.js"></script>
+</head>
+<body class="">
+<div class="page-layout">
+    <div id="navigation"></div>
+    <main class="main-content">
+        <header class="page-header">
+            <p class="page-kicker">Этап 3 · Задание № 2 · 10 минут на весь этап</p>
+            <h1>Сетевой лабиринт</h1>
+            <p id="team"></p>
+        </header>
+        <div class="memo"><b>Памятка</b>Найдите путь от S до T. Через стены проходить нельзя. Соберите символы на пути в порядке движения и замените их цифрами по ключу. Пропускайте тупики.</div>
+        <img class="diagram maze" src="maze.png" alt="Лабиринт с входом слева вверху и выходом справа внизу">
+        <strong>Ключ</strong><div class="key"><span><strong>◇</strong>1</span><span><strong>○</strong>5</span><span><strong>⊕</strong>4</span><span><strong>□</strong>3</span><span><strong>×</strong>9</span><span><strong>△</strong>8</span></div>
+        <div class="answers"><label>Шестизначный код<input name="code" inputmode="numeric" maxlength="6" placeholder="000000"></label></div>
+        <p class="field-hint" id="saved" role="status"></p>
+    </main>
+</div>
+</body>
+</html>

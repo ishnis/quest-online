@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Складская накладная — Квест «Школа Online»</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="navigation.js"></script>
+</head>
+<body>
+    <div class="page-layout">
+        <div id="navigation"></div>
+
+        <main class="main-content">
+            <header class="page-header">
+                <p class="page-kicker">Этап 1.2 · Засекреченный склад</p>
+                <h1>Складская накладная</h1>
+            </header>
+
+            <section class="panel" id="invoice-gate" aria-labelledby="gate-title">
+                <h2 id="gate-title">Введите код ведущего</h2>
+                <p class="instructions">После ввода кода начнутся пять минут на расшифровку накладной.</p>
+                <form class="unlock-form" id="invoice-unlock">
+                    <div>
+                        <label for="invoice-code">Код</label>
+                        <input id="invoice-code" type="text" inputmode="numeric" autocomplete="off" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Открыть задание</button>
+                </form>
+                <p class="message" id="code-message" role="status" data-tone="error"></p>
+            </section>
+
+            <section class="panel" id="invoice-task" aria-labelledby="invoice-title" hidden>
+                <div class="puzzle-heading">
+                    <h2 id="invoice-title" tabindex="-1">Накладная № 001</h2>
+                    <p class="time-limit">Осталось <span class="quest-clock" id="invoice-clock">05:00</span></p>
+                </div>
+                <p class="task-team">Команда <strong id="invoice-team"></strong></p>
+                <p class="instructions">Сопоставьте каждую запись с оборудованием из филворда, расшифруйте количество и заполните все четыре строки.</p>
+
+                <form id="invoice-form" autocomplete="off">
+                    <div class="memo"><b>Сохранившиеся записи инженера</b><ol id="notes"></ol></div>
+                    <table class="invoice-table">
+                        <thead><tr><th>№</th><th>Оборудование</th><th>Шифр</th><th>Количество</th></tr></thead>
+                        <tbody id="invoice-rows"></tbody>
+                    </table>
+                    <p class="field-hint" id="invoice-hint">Две попытки в пределах пяти минут. За каждую неверную сдачу снимаются 2 балла.</p>
+                    <div class="puzzle-footer invoice-actions">
+                        <a class="task-link" href="stage1a.html">← К филворду</a>
+                        <button type="submit" class="btn btn-primary" id="invoice-submit">Сдать накладную</button>
+                    </div>
+                </form>
+
+                <p class="message" id="invoice-status" role="status"></p>
+            </section>
+        </main>
+    </div>
+
+    <template id="invoice-row-template">
+        <tr class="invoice-controls">
+            <td class="number"></td>
+            <td><input aria-label="Оборудование" class="item-input" required></td>
+            <td class="invoice-cipher"></td>
+            <td><input aria-label="Количество" class="quantity-input" type="number" inputmode="numeric" min="0" step="1" required></td>
+        </tr>
+    </template>
+
+    <script src="quest-session.js"></script>
+    <script src="invoice.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Зашифрованный архив — Школа Online</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="quest-session.js"></script>
+    <script defer src="navigation.js"></script>
+    <script defer src="tasks.js"></script>
+</head>
+<body class="">
+<div class="page-layout">
+    <div id="navigation"></div>
+    <main class="main-content">
+        <header class="page-header">
+            <p class="page-kicker">Этап 3 · Задание № 1 · 10 минут на весь этап</p>
+            <h1>Зашифрованный архив</h1>
+            <p id="team"></p>
+        </header>
+        <p>Восстановите пароль по координатам букв. Некоторые пары повреждены.</p>
+        <div class="memo"><b>Памятка · Квадрат Полибия</b>Первая цифра пары указывает строку, вторая — столбец. Например, 12 означает букву Б. В парах со звёздочкой сначала поменяйте цифры местами. Пустые клетки не используются.</div>
+        <table aria-label="Квадрат Полибия"><tr><th></th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><th>1</th><td>А</td><td>Б</td><td>В</td><td>Г</td><td>Д</td><td>Е</td></tr><tr><th>2</th><td>Ё</td><td>Ж</td><td>З</td><td>И</td><td>Й</td><td>К</td></tr><tr><th>3</th><td>Л</td><td>М</td><td>Н</td><td>О</td><td>П</td><td>Р</td></tr><tr><th>4</th><td>С</td><td>Т</td><td>У</td><td>Ф</td><td>Х</td><td>Ц</td></tr><tr><th>5</th><td>Ч</td><td>Ш</td><td>Щ</td><td>Ъ</td><td>Ы</td><td>Ь</td></tr><tr><th>6</th><td>Э</td><td>Ю</td><td>Я</td><td>–</td><td>–</td><td>–</td></tr></table>
+        <div class="memo"><b>Повреждённая запись</b><p class="cipher">23* 11 36 25* 36 34* 42</p></div>
+        <div class="answers"><label>Исправленные координаты<input name="pairs" placeholder="Например, 12 23 …"></label>
+        <label>Пароль<input name="password"></label></div>
+        <p class="field-hint" id="saved" role="status"></p>
+    </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — Квест «Операция: Школа Online»</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="navigation.js"></script>
+</head>
+<body>
+    <div class="page-layout">
+        <div id="navigation"></div>
+
+        <main class="main-content">
+            <header class="page-header">
+                <p class="page-kicker">Регистрация</p>
+                <h1>Операция: Школа Online</h1>
+            </header>
+
+            <section class="panel registration-panel" aria-labelledby="registration-title">
+                <h2 id="registration-title">Регистрация команды</h2>
+
+                <form id="registration-form">
+                    <div class="form-group">
+                        <label for="team-name">Название команды</label>
+                        <input type="text" id="team-name" name="teamName" required placeholder="Например, Хакеры 2.0">
+                    </div>
+
+                    <fieldset class="participants">
+                        <legend>Участники команды</legend>
+                        <p class="field-hint" id="participant-hint">Для каждого участника выберите школу, затем введите несколько букв имени или фамилии. В команде должно быть минимум два человека.</p>
+                        <div id="participant-fields"></div>
+                        <button type="button" class="btn btn-secondary add-participant" id="add-participant">
+                            <span aria-hidden="true">+</span> Добавить участника
+                        </button>
+                    </fieldset>
+
+                    <button type="submit" class="btn btn-primary" id="btn-register">Зарегистрировать команду</button>
+                </form>
+
+                <p id="reg-message" class="message" role="status"></p>
+            </section>
+
+            <section class="start-section" aria-label="Начало квеста">
+                <button type="button" class="btn btn-primary" id="btn-start" aria-describedby="start-hint" disabled>Начать квест <span aria-hidden="true">→</span></button>
+                <p class="field-hint" id="start-hint">Сначала зарегистрируйте команду.</p>
+            </section>
+        </main>
+    </div>
+
+    <template id="participant-template">
+        <div class="participant" role="group">
+            <div class="participant-heading">
+                <span class="participant-title"></span>
+                <button type="button" class="remove-participant" hidden>Убрать</button>
+            </div>
+            <div class="participant-controls">
+                <div>
+                    <label class="school-label">Школа</label>
+                    <select name="schools" required>
+                        <option value="">Выберите школу</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="student-label">Ученик</label>
+                    <div class="student-picker">
+                        <input type="text" name="participants" placeholder="Имя или фамилия" autocomplete="off" required disabled
+                            role="combobox" aria-autocomplete="list" aria-expanded="false" aria-describedby="participant-hint">
+                        <div class="student-dropdown" hidden>
+                            <ul class="student-options" role="listbox"></ul>
+                            <p class="student-empty" role="status" hidden></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="quest-session.js"></script>
+    <script src="script_main.js"></script>
+</body>
+</html>

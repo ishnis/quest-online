@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Сетевая авария — Школа Online</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="quest-session.js"></script>
+    <script defer src="navigation.js"></script>
+    <script defer src="tasks.js"></script>
+</head>
+<body class="wide">
+<div class="page-layout">
+    <div id="navigation"></div>
+    <main class="main-content">
+        <header class="page-header">
+            <p class="page-kicker">Этап 4 · 10 минут · 20 маршрутизаторов</p>
+            <h1>Сетевая авария</h1>
+            <p id="team"></p>
+        </header>
+        <p><strong>Найдите кратчайший по времени путь от ноутбука S до сервера T.</strong></p>
+        <p>Линии 2–7 и 14–19 не работают. Сложите задержки всех линий маршрута.</p>
+        <div class="scroll" tabindex="0"><img class="diagram network" src="network.png" alt="Схема сети с задержками в миллисекундах и двумя обрывами"></div>
+        <div class="answers"><label>Маршрут<input name="route" placeholder="S → номера маршрутизаторов → T"></label>
+        <label>Сумма задержек, мс<input name="delay" type="number" min="0"></label></div>
+        <p class="field-hint" id="saved" role="status"></p>
+    </main>
+</div>
+</body>
+</html>

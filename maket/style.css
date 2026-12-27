@@ -1,0 +1,139 @@
+.puzzle-heading, .puzzle-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 12px;
+}
+
+.time-limit {
+    border-radius: 6px;
+    padding: 4px 9px;
+    background: var(--accent-soft);
+    color: var(--accent-hover);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.instructions {
+    margin: 14px 0 20px;
+    color: var(--muted);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(15, minmax(0, 1fr));
+    gap: clamp(1px, .4vw, 3px);
+    width: min(100%, 512px);
+    margin-inline: auto;
+    padding: clamp(3px, 1vw, 8px);
+    border-radius: 9px;
+    background: var(--divider);
+    user-select: none;
+}
+
+.cell {
+    display: grid;
+    aspect-ratio: 1;
+    place-items: center;
+    border-radius: 3px;
+    background: var(--surface);
+    font-size: clamp(10px, 2.65vw, 16px);
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.cell:hover {
+    background: var(--accent-soft);
+}
+
+.cell.selected {
+    background: #b7cef6;
+    color: #143a7b;
+}
+
+.found-color-0 { background: #f9a9a9; }
+.found-color-1 { background: #9bc5fd; }
+.found-color-2 { background: #99e4b5; }
+.found-color-3 { background: #ffe18d; }
+.found-color-4 { background: #c6b6f6; }
+.found-color-5 { background: #f6b1d7; }
+.found-color-6 { background: #ffc0a3; }
+.found-color-7 { background: #92e0da; }
+
+.cell.found {
+    pointer-events: none;
+}
+
+.puzzle-footer {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--divider);
+}
+
+.counter {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.counter strong {
+    color: var(--accent);
+}
+
+.quest-clock {
+    margin-inline-start: 2px;
+    font-variant-numeric: tabular-nums;
+}
+
+.task-team {
+    margin-top: 8px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.task-team strong {
+    color: var(--ink);
+}
+
+.grid-container.is-complete .cell {
+    pointer-events: none;
+}
+
+.unlock-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 12px;
+}
+
+.unlock-form input {
+    max-width: 200px;
+}
+
+.invoice-controls input[readonly] {
+    background: #f1f4f8;
+}
+
+#invoice-form .invoice-controls input[aria-invalid="true"], #invoice-code[aria-invalid="true"] {
+    border-color: #bf5549;
+    background: #fff5f3;
+}
+
+.task-link {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.message[data-tone="error"]:not(:empty) {
+    border-color: #efc0bb;
+    background: #fff3f0;
+    color: #8e3028;
+}
+
+.message[data-tone="neutral"]:not(:empty) {
+    border-color: var(--border);
+    background: #f1f5fa;
+    color: var(--ink);
+}

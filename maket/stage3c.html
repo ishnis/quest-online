@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Перепутанные пакеты — Школа Online</title>
+    <link rel="stylesheet" href="style_main.css">
+    <link rel="stylesheet" href="quest.css">
+    <script defer src="quest-session.js"></script>
+    <script defer src="navigation.js"></script>
+    <script defer src="tasks.js"></script>
+</head>
+<body class="">
+<div class="page-layout">
+    <div id="navigation"></div>
+    <main class="main-content">
+        <header class="page-header">
+            <p class="page-kicker">Этап 3 · Задание № 3 · 10 минут на весь этап</p>
+            <h1>Перепутанные пакеты</h1>
+            <p id="team"></p>
+        </header>
+        <p>Сначала восстановите порядок пакетов. Затем прочитайте крупные буквы карточек в этом порядке. Каждую карточку используйте один раз.</p>
+        <div class="memo"><b>Сохранившиеся условия</b><ol>
+        <li>В стоит сразу после А.</li><li>Г находится раньше А, но не на первом месте.</li>
+        <li>Между Д и Б ровно три пакета.</li><li>Е — последний.</li><li>Д находится раньше Г.</li></ol></div>
+        <div class="tools"><button class="tool" data-letter="А">Пакет А<br><strong class="cipher">Н</strong></button><button class="tool" data-letter="Б">Пакет Б<br><strong class="cipher">Л</strong></button><button class="tool" data-letter="В">Пакет В<br><strong class="cipher">А</strong></button><button class="tool" data-letter="Г">Пакет Г<br><strong class="cipher">А</strong></button><button class="tool" data-letter="Д">Пакет Д<br><strong class="cipher">К</strong></button><button class="tool" data-letter="Е">Пакет Е<br><strong class="cipher">Ы</strong></button></div>
+        <div class="answers"><label>Порядок пакетов<input name="order" readonly placeholder="Нажимайте на карточки по порядку"></label>
+        <label>Пароль<input name="password"></label></div>
+        <p class="field-hint" id="saved" role="status"></p>
+    </main>
+</div>
+</body>
+</html>
